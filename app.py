@@ -17,7 +17,7 @@ def is_natural(value):
     except (ValueError, TypeError):
         return None
 
-@app.route("/s8n6a6@gmail.com") 
+@app.route("/s8n6a6_gmail_com")
 def compute_lcm():
     x_raw = request.args.get("x")
     y_raw = request.args.get("y")
